@@ -1,12 +1,12 @@
-<fed:ReferenceEPR xmlns:fed="http://docs.oasis-open.org/wsfed/federation/200706" xmlns:ssp="urn:x-simplesamlphp:namespace" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:m="https://www.w3schools.com/prices" ssp:attr1="testval1">
-  <wsa10:Address ssp:attr2="testval2">https://login.microsoftonline.com/login.srf</wsa10:Address>
-  <wsa10:ReferenceParameters ssp:attr3="testval3">
-    <m:GetPrice>
+<fed:ReferenceEPR xmlns:fed="http://docs.oasis-open.org/wsfed/federation/200706" xmlns:ssp="urn:x-simplesamlphp:namespace" ssp:attr1="testval1">
+  <wsa10:Address xmlns:wsa10="http://www.w3.org/2005/08/addressing" ssp:attr2="testval2">https://login.microsoftonline.com/login.srf</wsa10:Address>
+  <wsa10:ReferenceParameters xmlns:wsa10="http://www.w3.org/2005/08/addressing" ssp:attr3="testval3">
+    <m:GetPrice xmlns:m="https://www.w3schools.com/prices">
       <m:Item>Pears</m:Item>
     </m:GetPrice>
   </wsa10:ReferenceParameters>
-  <wsa10:Metadata ssp:attr4="testval4">
-    <m:GetPrice>
+  <wsa10:Metadata xmlns:wsa10="http://www.w3.org/2005/08/addressing" ssp:attr4="testval4">
+    <m:GetPrice xmlns:m="https://www.w3schools.com/prices">
       <m:Item>Apples</m:Item>
     </m:GetPrice>
   </wsa10:Metadata>
